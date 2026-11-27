@@ -18,6 +18,7 @@ Most of my repos are private (client work), so here's a fully white-labeled tour
 - **Registration & Verification Platform** — a public registration system with verifiable reference numbers and an internal admin suite for staff. (Next.js · Laravel)
 - **Inventory Management System** — stock, lot, and expiry tracking with allocation across multiple facilities. (Laravel · React · MySQL)
 - **Workforce & Attendance System** — attendance, scheduling, leaves, and salary adjustments with role-based access control. (React · Vite · Laravel · MySQL)
+- **[Asset Management System](https://github.com/knvillena/asset-management-showcase)** — equipment inventory with QR labels, assignment receipts, stocktakes, supplies, and maintenance, behind two-factor sign-in. (Next.js · Laravel · PostgreSQL · Redis)
 
 ## Technologies & Tools 🔧
 
