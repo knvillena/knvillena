@@ -24,6 +24,7 @@ Most of my repos are private (client work), so here's a fully white-labeled tour
 ## Personal Projects 🏁
 
 - **[Race Timing Dashboard](https://github.com/knvillena/race-timing-dashboard-showcase)** — an unofficial Formula 1 fan project with live and replay timing, track maps, and race analytics. (React · three.js · Rust)
+- **[PSGC Parser](https://github.com/knvillena/go-psgc-parser)** — an open-source command-line tool that turns the Philippine Standard Geographic Code datafile into CSVs of regions, provinces, cities/municipalities, and barangays. (Go)
 
 ## Technologies & Tools 🔧
 
