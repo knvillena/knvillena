@@ -14,11 +14,16 @@ Most of my repos are private (client work), so here's a fully white-labeled tour
 - **Enterprise Compliance Platform** — a large filing-and-review system where organizations submit periodic data filings and applications, and reviewer teams validate, approve, and monitor them. High-volume document processing backed by Rust and Go services. (Next.js · Laravel Octane · MySQL · Rust · Go)
 - **Public Search & Discovery Platform** — a consumer-facing platform for searching verified listings and locating nearby facilities, with usage analytics and trend reporting. (Next.js · Laravel · MySQL)
 - **Reference Data Platform** — a searchable, deeply structured catalog with guided filters, editorial content, change logs, analytics, and a Rust-rendered print publication. (Next.js · Laravel · MySQL · Rust)
-- **Document & Records Management Hub** — an authenticated workspace with record classification, versioning, full-text search, audit trails, virus scanning, and secure PDF previews. (Next.js · Laravel · PostgreSQL · Redis)
+- **[Document & Records Management Hub](https://github.com/knvillena/records-management-showcase)** — an authenticated workspace with record classification, versioning, full-text search, audit trails, virus scanning, and secure PDF previews. (Next.js · Laravel · PostgreSQL · Redis)
 - **Registration & Verification Platform** — a public registration system with verifiable reference numbers and an internal admin suite for staff. (Next.js · Laravel)
 - **Inventory Management System** — stock, lot, and expiry tracking with allocation across multiple facilities. (Laravel · React · MySQL)
-- **Workforce & Attendance System** — attendance, scheduling, leaves, and salary adjustments with role-based access control. (React · Vite · Laravel · MySQL)
+- **[Workforce & Attendance System](https://github.com/knvillena/workforce-attendance-showcase)** — attendance, scheduling, leaves, and salary adjustments with role-based access control. (React · Vite · Laravel · MySQL)
 - **[Asset Management System](https://github.com/knvillena/asset-management-showcase)** — equipment inventory with QR labels, assignment receipts, stocktakes, supplies, and maintenance, behind two-factor sign-in. (Next.js · Laravel · PostgreSQL · Redis)
+- **[Community Marketplace](https://github.com/knvillena/community-marketplace-showcase)** — residents buy and sell home-cooked food and preloved goods, with seller approval, order tracking, and moderation. (Next.js · Laravel · PostgreSQL)
+
+## Personal Projects 🏁
+
+- **[Race Timing Dashboard](https://github.com/knvillena/race-timing-dashboard-showcase)** — an unofficial Formula 1 fan project with live and replay timing, track maps, and race analytics. (React · three.js · Rust)
 
 ## Technologies & Tools 🔧
 
