@@ -20,6 +20,7 @@ Most of my repos are private (client work), so here's a fully white-labeled tour
 - **[Workforce & Attendance System](https://github.com/knvillena/workforce-attendance-showcase)** — attendance, scheduling, leaves, and salary adjustments with role-based access control. (React · Vite · Laravel · MySQL)
 - **[Asset Management System](https://github.com/knvillena/asset-management-showcase)** — equipment inventory with QR labels, assignment receipts, stocktakes, supplies, and maintenance, behind two-factor sign-in. (Next.js · Laravel · PostgreSQL · Redis)
 - **[Community Marketplace](https://github.com/knvillena/community-marketplace-showcase)** — residents buy and sell home-cooked food and preloved goods, with seller approval, order tracking, and moderation. (Next.js · Laravel · PostgreSQL)
+- **[Junk Hauling & Scrap Marketplace](https://github.com/knvillena/junk-hauling-marketplace-showcase)** — residents post unwanted appliances, furniture, and scrap for nearby junk shops and haulers to quote with netted credits and charges, settled from actual pickup weights. (Next.js · Laravel · SQLite)
 
 ## Personal Projects 🏁
 
