@@ -28,6 +28,7 @@ Most of my repos are private (client work), so here's a fully white-labeled tour
 - **[PSGC Parser](https://github.com/knvillena/go-psgc-parser)** — an open-source command-line tool that turns the Philippine Standard Geographic Code datafile into CSVs of regions, provinces, cities/municipalities, and barangays. (Go)
 - **[Laravel Sibling Cookies](https://github.com/knvillena/laravel-sibling-cookies)** — an open-source package, published on [Packagist](https://packagist.org/packages/knvillena/laravel-sibling-cookies), that gives Laravel apps sharing a parent cookie domain their own XSRF and remember-me cookie names, plus a setup checker. (PHP · Laravel)
 - **[Next Sanctum Starter](https://github.com/knvillena/next-sanctum-starter)** — an open-source starter kit for a Next.js frontend and a Laravel API, with Sanctum cookie sign-in, roles and permissions, and an auth audit log. (Next.js · Laravel)
+- **[Next.js + Laravel for Rust Starter](https://github.com/knvillena/rust-laravel)** — an open-source starter for a Next.js frontend and a [Laravel for Rust](https://laravel.com/rust/docs) API, with session-cookie sign-in, password reset, and email verification. (Next.js · Laravel for Rust · PostgreSQL)
 
 ## Technologies & Tools 🔧
 
